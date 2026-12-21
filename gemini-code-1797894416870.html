@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two Roads to Freedom</title>
+<meta name="description" content="A school exhibit comparing the American Revolution in David McCullough’s 1776 with the Exodus from Egypt.">
+<meta name="theme-color" content="#3182ce">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='16' height='32' fill='%233182ce'/%3E%3Crect x='16' width='16' height='32' fill='%23dd6b20'/%3E%3C/svg%3E">
+<style>
+:root{
+  --wall:#f8fafc;--ink:#0f172a;--quiet:#64748b;--rule:#cbd5e1;--river:#2563eb;--sand:#ea580c;--plate:#ffffff;--on-dark:#f8fafc;
+  --bg-gradient: linear-gradient(135deg, #f0f9ff 0%, #fff7ed 100%);
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --wall:#0f172a;--ink:#f8fafc;--quiet:#94a3b8;--rule:#334155;--river:#60a5fa;--sand:#fbbf24;--plate:#1e293b;
+    --bg-gradient: linear-gradient(135deg, #0f172a 0%, #172033 100%);
+  }
+}
+:root[data-theme="dark"]{
+  --wall:#0f172a;--ink:#f8fafc;--quiet:#94a3b8;--rule:#334155;--river:#60a5fa;--sand:#fbbf24;--plate:#1e293b;
+  --bg-gradient: linear-gradient(135deg, #0f172a 0%, #172033 100%);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wall);background-image:var(--bg-gradient);color:var(--ink);font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:1.0625rem;line-height:1.75;min-height:100vh;display:flex;flex-direction:column}
+main,.site{flex:1}
+a{color:inherit}
+a:focus-visible,h2:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--river);color:var(--on-dark);padding:.6rem 1rem;z-index:5}
+.skip:focus{left:0}
+.wrap{max-width:48rem;margin:0 auto;padding:0 1.5rem}
+.bar{height:8px;background:linear-gradient(90deg,var(--river) 0%, #9333ea 50%, var(--sand) 100%)}
+
+/* header */
+.head{border-bottom:1px solid var(--rule);background:var(--plate)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1.6rem;padding-top:1rem;padding-bottom:1rem;font-size:.92rem}
+.brand{margin-right:auto;font-size:1.05rem;text-decoration:none;font-weight:700;color:var(--river)}
+.head a:not(.brand){color:var(--quiet);text-decoration:none}
+.head a:not(.brand):hover,.head a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:var(--sand)}
+.head.home{display:none}
+
+/* home */
+.hero{padding:4.5rem 0 1rem}
+h1{font-size:clamp(2.7rem,9vw,4.9rem);line-height:1;font-weight:400;letter-spacing:-.018em;margin:0 0 1.6rem}
+.intro{font-size:1.28rem;line-height:1.65;max-width:35rem;margin:0}
+.intro em{font-style:normal;border-bottom:3px solid var(--river);color:var(--river);font-weight:600}
+.intro em+em{border-color:var(--sand);color:var(--sand)}
+.art{display:block;width:100%;height:auto;margin:2.6rem 0 .5rem}
+.menu{list-style:none;margin:1.5rem 0 4.5rem;padding:0;border-top:1px solid var(--rule)}
+.menu a{display:grid;gap:.1rem;padding:1.15rem .25rem;border-bottom:1px solid var(--rule);text-decoration:none;border-left:4px solid transparent;transition:all .2s}
+.menu a:hover{border-left-color:var(--sand);padding-left:1rem;background:linear-gradient(90deg, rgba(234,88,12,0.08) 0%, transparent 100%);}
+.menu strong{font-weight:600;font-size:1.35rem;color:var(--river)}
+.menu span{color:var(--quiet);font-size:.95rem;line-height:1.5}
+@media (min-width:42rem){.menu a{grid-template-columns:16rem 1fr;align-items:baseline;gap:1.5rem}}
+
+/* inner pages */
+.page{padding:3.5rem 0 4rem}
+.page h2{font-size:clamp(2.1rem,6vw,3.1rem);font-weight:400;line-height:1.08;letter-spacing:-.01em;margin:0 0 1rem}
+.lead{font-size:1.25rem;line-height:1.6;color:var(--quiet);margin:0 0 2.2rem;max-width:36rem}
+.page h3{font-size:1.15rem;margin:2.2rem 0 .3rem;color:var(--river)}
+.page p{margin:0 0 1.1rem;max-width:40rem}
+.pair{display:grid;gap:1.25rem;margin:1.5rem 0 2rem}
+@media (min-width:42rem){.pair{grid-template-columns:1fr 1fr}}
+.plate{background:var(--plate);border:1px solid var(--rule);border-top:5px solid var(--river);padding:1.25rem 1.4rem;border-radius:6px;box-shadow:0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -1px rgba(0,0,0,0.03)}
+.plate.b{border-top-color:var(--sand)}
+.plate h3{margin:0 0 .4rem;color:var(--ink)}
+.plate p{margin:0}
+.scroll{overflow-x:auto;margin:2rem 0}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.97rem;line-height:1.55;background:var(--plate);border-radius:8px;overflow:hidden;box-shadow:0 2px 4px rgba(0,0,0,0.02)}
+caption{text-align:left;font-weight:700;padding-bottom:.6rem;color:var(--quiet)}
+th,td{text-align:left;vertical-align:top;padding:.8rem 1rem;border-top:1px solid var(--rule)}
+thead th{border-top:0;border-bottom:3px solid var(--rule);font-weight:700;background:rgba(0,0,0,0.02)}
+thead th:nth-child(2){border-bottom-color:var(--river)}
+thead th:nth-child(3){border-bottom-color:var(--sand)}
+tbody th{font-weight:600;color:var(--quiet);width:22%}
+.note{border-left:4px solid var(--sand);padding:.4rem 1rem .4rem 1.1rem;color:var(--quiet);font-style:italic;background:rgba(234,88,12,0.05);border-radius:0 6px 6px 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--rule);font-size:.95rem}
+.pager a{text-underline-offset:4px;font-weight:600;color:var(--river)}
+.pager a:hover{color:var(--sand)}
+ul.refs{padding-left:1.2rem;max-width:40rem}
+ul.refs li{margin-bottom:.9rem}
+
+footer{border-top:1px solid var(--rule);color:var(--quiet);font-size:.85rem;padding:1.4rem 0 2.2rem;background:var(--plate)}
+.view{display:none}
+.view.on{display:block}
+.site.on{display:flex;flex-direction:column}
+#gc{display:block;width:100%;height:auto;background:#0e1626;border:1px solid var(--rule);border-top:5px solid var(--sand);border-radius:8px;touch-action:none;cursor:pointer;box-shadow:0 10px 15px -3px rgba(0,0,0,0.1)}
+.keys{font-size:.88rem;color:var(--quiet);margin:.9rem 0 1rem;line-height:1.8;max-width:none!important}
+.pad{display:none;gap:.5rem;margin-top:.7rem}
+.pad button{flex:1;font:inherit;font-size:1.1rem;padding:.9rem 0;background:var(--plate);color:var(--ink);border:1px solid var(--rule);border-radius:6px;touch-action:none;user-select:none;-webkit-user-select:none;font-weight:600}
+.pad button:active{background:var(--rule)}
+@media (pointer:coarse){.pad{display:flex}}
+@media (prefers-reduced-motion:no-preference){.view.on{animation:in .35s ease-out}@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}}
+@media (prefers-reduced-motion:reduce){.menu a{transition:none}}
+.kicker{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);margin:0 0 1.1rem;font-weight:700}
+.about{border-top:1px solid var(--rule);padding:2.2rem 0 3.5rem}
+.about h2{font-size:1.5rem;font-weight:600;margin:0 0 .8rem;color:var(--river)}
+.about p{color:var(--quiet);max-width:38rem;margin:0 0 1rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem;margin:1.8rem 0}
+.facts div{background:var(--plate);border:1px solid var(--rule);padding:1.2rem 1rem;text-align:center;border-radius:8px;border-top:4px solid var(--river);box-shadow:0 2px 4px rgba(0,0,0,0.03)}
+.facts div:nth-child(2){border-top-color:#9333ea}
+.facts div:nth-child(3){border-top-color:var(--sand)}
+.facts b{display:block;font-size:1.6rem;font-weight:600;color:var(--ink);line-height:1.2;margin-bottom:0.2rem}
+.facts span{font-size:.85rem;color:var(--quiet);line-height:1.35;display:block}
+.tl{list-style:none;margin:1.2rem 0 1.6rem;padding:0 0 0 1.5rem;border-left:3px solid var(--river)}
+.tl.b{border-left-color:var(--sand)}
+.tl li{position:relative;margin:0 0 1.3rem;max-width:38rem}
+.tl li::before{content:"";position:absolute;left:calc(-1.5rem - 7.5px);top:.4rem;width:12px;height:12px;border-radius:50%;background:var(--plate);border:3px solid var(--river)}
+.tl.b li::before{border-color:var(--sand)}
+.tl b{display:block;font-size:.9rem;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.03em;color:var(--ink);margin-bottom:0.1rem}
+.page h3{border-top:1px solid var(--rule);padding-top:1.4rem}
+.hero{position:relative}
+@media print{.facts,.tl{break-inside:avoid}}
+@media print{.head,.pager,.skip,footer .nav{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="head" id="head">
+  <div class="wrap">
+    <a class="brand" href="#home">Two Roads to Freedom</a>
+    <nav class="nav" aria-label="Exhibit pages" style="display:contents">
+      <a href="#leaders" data-p="leaders">The Leaders</a>
+      <a href="#crossing" data-p="crossing">The Crossing</a>
+      <a href="#journey" data-p="journey">The Long Journey</a>
+      <a href="#breaks" data-p="breaks">Where the Comparison Breaks</a>
+      <a href="#game" data-p="game">The Game</a>
+      <a href="#sources" data-p="sources">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<div id="content" tabindex="-1" style="outline:0;flex:1">
+
+<!-- HOME -->
+<main id="home" class="view on">
+  <div class="bar"></div>
+  <div class="wrap">
+    <section class="hero">
+      <p class="kicker">A school history exhibit</p>
+      <h1>Two Roads to Freedom</h1>
+      <p class="intro">Two leaders walked their people out of bondage. One crossed <em>a sea</em>. The other crossed <em>a river in a storm</em>. This exhibit sets David McCullough’s <i>1776</i> beside the Exodus from Egypt to ask what the two journeys share, and where they part.</p>
+      <svg class="art" viewBox="0 0 600 90" role="img" aria-label="A wave on the left and a desert dune on the right meeting at the center" fill="none" stroke-width="4" stroke-linecap="round">
+        <path d="M2 55 Q27 25 52 55 T102 55 T152 55 T202 55 T252 55 T298 55" stroke="var(--river)"/>
+        <path d="M302 55 Q350 10 400 50 T480 62 Q540 75 598 40" stroke="var(--sand)"/>
+        <path d="M2 80H598" stroke="var(--rule)" stroke-width="2"/>
+      </svg>
+    </section>
+    <nav aria-label="Exhibit pages">
+      <ul class="menu">
+        <li><a href="#leaders"><strong>The Leaders</strong><span>George Washington and Moses, and the burden each carried</span></a></li>
+        <li><a href="#crossing"><strong>The Crossing</strong><span>The Delaware in a winter storm, the sea in front of Pharaoh’s army</span></a></li>
+        <li><a href="#journey"><strong>The Long Journey</strong><span>Retreat, hunger and doubt on the road to freedom</span></a></li>
+        <li><a href="#breaks"><strong>Where the Comparison Breaks</strong><span>The limits of setting history beside scripture</span></a></li>
+        <li><a href="#game"><strong>The Game</strong><span>Walk both roads yourself</span></a></li>
+        <li><a href="#sources"><strong>Sources</strong><span>Books and texts used in this exhibit</span></a></li>
+      </ul>
+    </nav>
+    <section class="about">
+      <h2>About this exhibit</h2>
+      <p>In the winter of 1776 an exhausted American army crossed the Delaware River in a storm, and in the story of Exodus a people crossed a sea with an army behind them. This exhibit reads David McCullough’s <i>1776</i> beside the Book of Exodus to see what each journey asks of the leader and of the people who follow.</p>
+      <p>Each room looks at one question: who led, how the crossing happened, what the long road was like, and where the comparison stops working. Then you can walk both roads yourself in the game, and check the sources at the end.</p>
+    </section>
+  </div>
+</main>
+
+<!-- INNER PAGES -->
+<main id="inner" class="view">
+  <div class="bar"></div>
+  <div class="wrap">
+
+    <article id="leaders" class="page" hidden>
+      <h2 tabindex="-1">The Leaders</h2>
+      <p class="lead">Neither man begins as a certain hero. Each is asked to hold together people who are afraid.</p>
+      <div class="pair">
+        <div class="plate"><h3>George Washington</h3><p>A Virginia planter chosen to command the Continental Army. In McCullough’s account he makes real mistakes in 1776, loses battles, and keeps going anyway.</p></div>
+        <div class="plate b"><h3>Moses</h3><p>Raised in Pharaoh’s household, then a shepherd in exile. He is sent back to Egypt to free the Israelites and protests that he is not the right man (Exodus 3–4).</p></div>
+      </div>
+      <div class="scroll">
+        <table>
+          <caption>The two leaders side by side</caption>
+          <thead><tr><th scope="col"></th><th scope="col">Washington</th><th scope="col">Moses</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Role</th><td>Commander in chief of the Continental Army</td><td>Leader and prophet of the Israelites</td></tr>
+            <tr><th scope="row">Background</th><td>Virginia planter and former militia officer</td><td>A Hebrew raised in Pharaoh’s household, later a shepherd in Midian</td></tr>
+            <tr><th scope="row">Reluctance</th><td>Told Congress he feared he was not equal to the command</td><td>Objects that he is slow of speech (Exodus 4)</td></tr>
+            <tr><th scope="row">Opponent</th><td>The British army and navy</td><td>Pharaoh and the Egyptian army</td></tr>
+            <tr><th scope="row">His people</th><td>Soldiers from the colonies, many serving short terms</td><td>Enslaved Hebrew families</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Washington in 1776</h3>
+      <p>George Washington was 44 and had never commanded an army this large against a power this strong. McCullough shows a leader who makes costly mistakes at New York, learns from them, and survives by retreating when he has to. His great skill in this year is endurance: he keeps an army alive long enough to fight again.</p>
+      <h3>Moses in Exodus</h3>
+      <p>Moses is born under a death decree, is saved by Pharaoh’s daughter, and flees Egypt after killing an Egyptian (Exodus 2). At the burning bush he is sent back to confront Pharaoh and argues that he is the wrong man (Exodus 3–4). He becomes the one who speaks to Pharaoh, leads the escape, and carries the people’s complaints.</p>
+      <h3>Who stood beside them</h3>
+      <p>Neither leader works alone. Washington leans on officers such as Nathanael Greene and Henry Knox, whose cannon and boats matter again and again in McCullough’s account. Moses is helped by Aaron, who speaks for him, and in Exodus 17 Aaron and Hur hold up his arms during a battle until it is won. Both stories suggest that a leader’s greatest strength is the people he trusts.</p>
+      <div class="pager"><a href="#home">← Home</a><a href="#crossing">The Crossing →</a></div>
+    </article>
+
+    <article id="crossing" class="page" hidden>
+      <h2 tabindex="-1">The Crossing</h2>
+      <p class="lead">Both crossings turn the story. Before them the people were running or trapped. After them they were free to act.</p>
+      <div class="pair">
+        <div class="plate"><h3>The Delaware</h3><p>On the night of December 25–26, 1776, Washington took his army across a river choked with ice, in a storm of sleet and snow. They marched on Trenton and surprised the Hessian garrison.</p></div>
+        <div class="plate b"><h3>The Sea</h3><p>The Israelites stood between the sea and Pharaoh’s pursuing army. In Exodus 14 the waters open for them and close over the Egyptians.</p></div>
+      </div>
+      <div class="scroll">
+        <table>
+          <caption>Two crossings compared</caption>
+          <thead><tr><th scope="col"></th><th scope="col">The Delaware</th><th scope="col">The Sea</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Conditions</th><td>Winter night, sleet, snow and river ice</td><td>Pursuit by Pharaoh’s army with the water ahead (Exodus 14)</td></tr>
+            <tr><th scope="row">Direction</th><td>Toward the enemy, to attack</td><td>Away from the enemy, to escape</td></tr>
+            <tr><th scope="row">Outcome</th><td>Surprise victory at Trenton</td><td>The Israelites cross and the Egyptian army is destroyed</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">The Hebrew name of the sea can be translated as Red Sea or Sea of Reeds, depending on the Bible edition.</p>
+      <div class="facts"><div><b>Dec 25–26</b><span>1776, a night of sleet and snow</span></div><div><b>about 2,400</b><span>soldiers crossed the Delaware</span></div><div><b>about 900</b><span>Hessians captured at Trenton</span></div></div>
+      <h3>The night on the Delaware</h3>
+      <p>The plan was to cross before midnight and strike Trenton at dawn, but ice and wind slowed the boats. Soldiers from Massachusetts who knew boats, led by John Glover, ferried the army, the horses and the cannon in the dark. The crossing took most of the night, and the march to Trenton followed in worsening weather. Washington’s men attacked in the morning and won quickly, and the victory gave a discouraged army and country new hope.</p>
+      <h3>The sea in Exodus</h3>
+      <p>In Exodus 14 the Israelites are trapped with the sea in front of them and Pharaoh’s chariots behind. A pillar of cloud comes between the two camps, a strong wind drives the water back all night, and the people cross on dry ground. When the Egyptians follow, the water returns (Exodus 14:19–28). Chapter 15 answers with a song of victory.</p>
+      <h3>What each crossing means</h3>
+      <p>At the Delaware the army chooses to risk everything on one attack. At the sea the people have no choice at all, and they are saved rather than winning by their own effort. That difference matters when we compare the two stories.</p>
+      <div class="pager"><a href="#leaders">← The Leaders</a><a href="#journey">The Long Journey →</a></div>
+    </article>
+
+    <article id="journey" class="page" hidden>
+      <h2 tabindex="-1">The Long Journey</h2>
+      <p class="lead">The crossings were short. The roads around them were not.</p>
+      <h3>1776</h3>
+      <p>In the autumn Washington’s army lost New York and retreated across New Jersey. Men deserted, enlistments ran out, and supplies of shoes, food and blankets were thin. Thomas Paine’s <i>The American Crisis</i>, which begins “These are the times that try men’s souls,” was read to the troops before the Trenton attack.</p>
+      <h3>The Exodus</h3>
+      <p>After the sea came years in the wilderness. The people were hungry and thirsty and often complained that slavery had been easier (Exodus 16). The Bible describes forty years of wandering before a new generation entered the promised land.</p>
+      <h3>What the two roads share</h3>
+      <p>On both roads the leader’s hardest job was not winning a fight. It was keeping tired, frightened people from giving up.</p>
+      <h3>Timeline of 1776</h3>
+      <ul class="tl">
+        <li><b>August</b>The army loses the Battle of Long Island, then escapes across the East River at night.</li>
+        <li><b>September to November</b>New York is lost, and in November Fort Washington falls with nearly 3,000 men taken prisoner.</li>
+        <li><b>Late November to December</b>Washington retreats across New Jersey while enlistments run out and soldiers go home.</li>
+        <li><b>December 26</b>The surprise attack on Trenton turns the campaign around.</li>
+      </ul>
+      <h3>Timeline of the Exodus</h3>
+      <ul class="tl b">
+        <li><b>Bitter water</b>Three days after the sea, the people find only bitter water at Marah and complain (Exodus 15).</li>
+        <li><b>Hunger</b>God sends manna and quail, but the people keep fearing they will starve (Exodus 16).</li>
+        <li><b>Thirst and war</b>Water comes from a rock, and the Israelites fight a first battle in the desert (Exodus 17).</li>
+        <li><b>Loss of faith</b>After the report of the scouts, the people refuse to enter the land, and the wandering lasts forty years (Numbers 14).</li>
+      </ul>
+      <p>On both roads the same human problems appear: hunger, cold or thirst, desertion, and anger at the leader. The people’s greatest test is not the first crossing but staying together afterward.</p>
+      <div class="pager"><a href="#crossing">← The Crossing</a><a href="#breaks">Where the Comparison Breaks →</a></div>
+    </article>
+
+    <article id="breaks" class="page" hidden>
+      <h2 tabindex="-1">Where the Comparison Breaks</h2>
+      <p class="lead">A good comparison also names its limits.</p>
+      <h3>Who wins the victory</h3>
+      <p>In Exodus, God defeats Pharaoh’s army and the Israelites do not fight. At Trenton, Washington’s soldiers won by their own planning, risk and effort.</p>
+      <h3>How long it lasts</h3>
+      <p>Trenton did not end the Revolution. The war continued until 1783. The Exodus story treats the crossing of the sea as the moment of liberation.</p>
+      <h3>What kind of source</h3>
+      <p>McCullough writes history from letters, diaries and records. Exodus is scripture, a sacred story told by a faith tradition. Each deserves to be read on turn terms.</p>
+      <h3>The end of the road</h3>
+      <p>Washington lives to see independence won. Moses sees the promised land but dies before entering it (Deuteronomy 34).</p>
+      <h3>Freedom for whom</h3>
+      <p>The Exodus is a story about slaves escaping bondage. The American colonists were not enslaved in that sense, and many leaders of the Revolution, including Washington, held enslaved people themselves. That contradiction sits uneasily beside a story of liberation, and it is one reason the comparison has limits.</p>
+      <h3>Wanderers and founders</h3>
+      <p>The Israelites are shown as a people formed by years in the desert. The Americans were already colonies with governments, laws and a declaration of independence in July 1776. Their struggle was to defend a new nation, not to find one.</p>
+      <h3>Why compare them anyway</h3>
+      <p>Comparison helps us notice what a leader of any age must do: stay steady, trust others, and keep frightened people moving. Seeing where the stories differ keeps us honest, because it shows that history and scripture answer different questions.</p>
+      <div class="pager"><a href="#journey">← The Long Journey</a><a href="#game">The Game →</a></div>
+    </article>
+
+    <article id="game" class="page" hidden>
+      <h2 tabindex="-1">The Game</h2>
+      <p class="lead">Walk both roads. Levels 1–5 follow the winter of 1776, and levels 6–10 follow the desert of the Exodus. Each road ends in a battle.</p>
+      <p>The first road is cold and snowy, with redcoats, Hessian soldiers and, at the end, the King of England himself. The second is hot and dry, with Egyptian guards, plague-like locusts and a Pharaoh at the end. Springs, lifts and tall walls make you climb as well as jump. The game is not a record of events. It borrows the dangers each story describes: hunger, pursuit, crossing water, and the fear of falling behind.</p>
+      <canvas id="gc" width="800" height="600" aria-label="Platformer game: lead your people to freedom"></canvas>
+      <div class="pad" aria-label="Touch controls">
+        <button data-k="l" aria-label="Move left">◀</button><button data-k="r" aria-label="Move right">▶</button>
+        <button data-k="dash">Dash</button><button data-k="u">Jump</button>
+      </div>
+      <p class="keys"><b>Move</b> arrow keys or A / D &nbsp; <b>Jump</b> W, Up or Space &nbsp; <b>Dash</b> Z or Shift &nbsp; <b>Climb vines</b> Up / Down, then left or right to hop off &nbsp; <b>Pause</b> P &nbsp; <b>Restart level</b> R &nbsp; <b>Sound</b> M</p>
+      <p class="note">Stomp enemies from above. Every level hides one secret chest in a different kind of hiding place, so explore: climb vines, test suspicious walls and floors, and look up. Its power lasts only for that level. Enemies differ: some hop, some shoot, some charge and some fly. Crumbling blocks fall soon after you step on them, so keep moving. You can take three hits, and a fall into the river or lava is fatal. Every level is a different route (stairs, cliffs with vines, stepping stones, pillars, crumbling hops) and harder than the last, and each has its own music (press M to mute). Defeat the King or Pharaoh to open the final gate.</p>
+      <div class="pager"><a href="#breaks">← Where the Comparison Breaks</a><a href="#sources">Sources →</a></div>
+    </article>
+
+    <article id="sources" class="page" hidden>
+      <h2 tabindex="-1">Sources</h2>
+      <p class="lead">Books and texts used in this exhibit.</p>
+      <ul class="refs">
+        <li>McCullough, David. <i>1776</i>. New York: Simon &amp; Schuster, 2005.</li>
+        <li>The Book of Exodus, chapters 3–4 and 14–16, and Deuteronomy 34.</li>
+        <li>Paine, Thomas. <i>The American Crisis</i>, 1776.</li>
+      </ul>
+      <!-- Add the Bible edition your class used and any other sources here. -->
+      <h3>How the sources were used</h3>
+      <p>McCullough’s <i>1776</i> supplies the account of the year: the retreat, the crossing, and the victory at Trenton. Exodus supplies the story of the flight from Egypt and the first years in the wilderness. Paine’s <i>The American Crisis</i> shows the words read to the soldiers before the attack.</p>
+      <p class="note">Bible translations differ in names and wording, such as Red Sea or Sea of Reeds, so name the edition you use.</p>
+      <div class="pager"><a href="#game">← The Game</a><a href="#home">Home →</a></div>
+    </article>
+
+  </div>
+</main>
+
+</div>
+
+<footer><div class="wrap">Two Roads to Freedom — a school project on <i>1776</i> and the Exodus<!-- Add your name and class here. --></div></footer>
+
+<script>
+(function(){
+  var home=document.getElementById('home'),inner=document.getElementById('inner'),head=document.getElementById('head');
+  var pages=['leaders','crossing','journey','breaks','game','sources'];
+  function show(first){
+    var h=(location.hash||'').replace('#','');
+    var isPage=pages.indexOf(h)>-1;
+    home.classList.toggle('on',!isPage);
+    inner.classList.toggle('on',isPage);
+    head.classList.toggle('home',!isPage);
+    pages.forEach(function(p){document.getElementById(p).hidden=(p!==h)});
+    document.querySelectorAll('.head [data-p]').forEach(function(a){
+      if(a.dataset.p===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+    });
+    var t=isPage?document.querySelector('#'+h+' h2'):null;
+    document.title=t?t.textContent+' — Two Roads to Freedom':'Two Roads to Freedom';
+    window.scrollTo(0,0);
+    if(t&&!first)t.focus({preventScroll:true});
+  }
+  window.addEventListener('hashchange',function(){show(false)});
+  show(true);
+})();
+</script>
+<script>
+(function(){
+'use strict';
+var cv=document.getElementById('gc'),ctx=cv.getContext('2d'),W=800,H=600,T=40;
+var NAMES=['Retreat from Brooklyn','Crossing the Delaware','Frozen Roads of New Jersey','The Night March','Face the King','Bondage in Egypt','Into the Wilderness','The Sea of Reeds','Fire on Sinai','Pharaoh’s Chamber'];
+var GEAR=[['dj','Double jump'],['wj','Wall grip'],['dash','Dash'],['glide','Glide']];
+var st='title',lvl=1,theme='winter',fr=0,cam=0,shake=0,muted=false,toast='',toastT=0,banner=0;
+var K={l:0,r:0,u:0,d:0};
+var P={x:0,y:0,w:24,h:36,vx:0,vy:0,face:1,hp:3,ground:0,gp:null,inv:0,coy:0,jb:0,dash:0,canDash:1,canDJ:1,wall:0,lock:0,ab:{dj:0,wj:0,dash:0,glide:0},safe:{x:0,y:0},st:0,climb:0,vc:0};
+var plats,en,chests,hz,pits,cans,shots,parts,vines,holes,fakes,goal,boss,mapW,flakes=[];
+for(var i=0;i<80;i++)flakes.push({x:Math.random()*W,y:Math.random()*H,v:.6+Math.random()*1.6,s:1+Math.random()*2});
+
+/* ---------- sound ---------- */
+var ac;
+function sfx(f,ty,d,v){if(muted)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();var o=ac.createOscillator(),g=ac.createGain();o.type=ty||'sine';o.frequency.value=f;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(v||.05,ac.currentTime);g.gain.exponentialRampToValueAtTime(1e-4,ac.currentTime+(d||.1));o.start();o.stop(ac.currentTime+(d||.1))}catch(e){}}
+
+/* ---------- level generation ---------- */
+function rng(s){return function(){s|=0;s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function grid(C){var g=[];for(var y=0;y<15;y++)g.push(new Array(C).fill(' '));return g}
+var SEC=['A','B','C','D','B','C','A','D','B','C'];
+var LV=['dj','glide','dash','wj','dj','glide','dash','wj','dj','dash'];
+function gen(n){
+  var r=rng(n*7919+13),C=200+n*14,m=grid(C),x=0,h=11,i=0,hard=Math.min(.9,n*.09),ch=0,last='',sec=SEC[n-1],secX=C*(.12+r()*.33);
+  function set(a,b,c){if(a>=0&&a<C&&b>=0&&b<15)m[b][a]=c}
+  function fill(a,w,top){for(var q=0;q<w;q++)for(var y=top;y<15;y++)set(a+q,y,'=')}
+  function pit(a,w){for(var q=0;q<w;q++)set(a+q,13,'~')}
+  function pick(a){return a[Math.floor(r()*a.length)]}
+  function clamp(v,lo,hi){return Math.max(lo,Math.min(hi,v))}
+  /* special pieces: every one starts on firm ground and ends at a known height, so each level is a different route */
+  function special(){
+    var ok=['pillars','stones','crumble'];
+    if(h>=9)ok.push('stairsUp');
+    if(h>=10)ok.push('cliff');
+    if(h<=10)ok.push('stairsDown');
+    if(h<=9)ok.push('drop');
+    if(h>=8)ok.push('launch');
+    if(n>=2)ok.push('lift');
+    ok=ok.filter(function(o){return o!==last});
+    var t=pick(ok),k,q,g,w,ns;last=t;
+    fill(x,2,h);x+=2;
+    if(t==='stairsUp'){ns=Math.min(3+Math.floor(r()*2),h-6);for(k=0;k<ns;k++){fill(x,2,h-1-k);x+=2}h-=ns}
+    else if(t==='launch'){fill(x,9,h);set(x+1,h-1,'U');for(k=3;k<6;k++)for(q=h-5;q<h;q++)set(x+k,q,'=');if(n>=2)set(x+4,h-6,'E');x+=9}
+    else if(t==='lift'){pit(x,6);set(x+2,h,'N');x+=6;h=clamp(h+pick([-2,-1,1]),6,12);fill(x,3,h);x+=3}
+    else if(t==='stairsDown'){ns=Math.min(2+Math.floor(r()*3),12-h);for(k=0;k<ns;k++){fill(x,2,h+1+k);x+=2}h+=ns}
+    else if(t==='drop'){h+=Math.min(3+Math.floor(r()*2),12-h)}
+    else if(t==='cliff'){var ht=h-4;fill(x,4,ht);for(q=ht-1;q<h;q++)set(x-1,q,'I');x+=4;h=ht}
+    else if(t==='pillars'){
+      ns=3+Math.floor(r()*3);var tp=h;
+      for(k=0;k<ns;k++){g=2+(r()<hard*.8?1:0);w=pick([1,2,2,3]);tp=clamp(tp+pick([-1,0,0,1]),7,12);pit(x,g);x+=g;fill(x,w,tp);x+=w}
+      if(n>=3&&r()<.6)set(x-2,tp-4,'f');
+      h=tp;
+    }else if(t==='stones'){
+      ns=4+Math.floor(r()*3);var st=h;
+      for(k=0;k<ns;k++){g=2+(r()<hard?1:0);w=pick([1,2,2]);st=clamp(st+pick(r()<hard?[-2,-1,0,0,1,2]:[-1,0,0,1]),6,12);pit(x,g+w);for(q=0;q<w;q++)set(x+g+q,st,'=');x+=g+w}
+      if(n>=3&&r()<.6)set(x-3,st-4,'f');pit(x,2);x+=2;h=st;
+    }else{
+      ns=4+Math.floor(r()*3);pit(x,3*ns+2);
+      for(k=0;k<ns;k++)set(x+3*k+2,h-(k%2),'#');
+      x+=3*ns+2;
+    }
+  }
+  function secret(len,mid){
+    var k;
+    if(sec==='A'){for(var vy=h-6;vy<h;vy++)set(mid-1,vy,'I');for(k=0;k<3;k++)set(mid+k,h-5,'=');set(mid+1,h-6,'C')}
+    else if(sec==='B'){set(mid-1,h,'%');set(mid,h,'%');set(mid-1,h+1,'H');set(mid,h+1,'H');set(mid+1,h+1,'c')}
+    else if(sec==='C'){var a=mid-1;for(k=0;k<3;k++)set(a+k,h-2,'=');set(a,h-1,'=');set(a+2,h-1,'=');set(pick([a,a+2]),h-1,'z');set(a+1,h-1,'c')}
+    else{var s0=x+1,r3=Math.max(2,h-7);for(k=0;k<2;k++){set(s0+k,h-3,'=');set(s0+3+k,h-5,'=')}for(k=0;k<3;k++)set(s0+6+k,r3,'=');set(s0+7,r3-1,'C')}
+  }
+  function run(){
+    var chest=0,k,y;
+    if(i>=1&&!ch&&x>=secX&&h>=9)chest=++ch;
+    var len=i?3+Math.floor(r()*Math.max(3,8-n*.5)):7;
+    if(chest)len=Math.max(len,sec==='D'?10:6);
+    var mid=x+(len>>1);
+    fill(x,len,h);
+    if(!i)set(2,h-1,'S');
+    else if(chest)secret(len,mid);
+    else if(len>=4&&r()<.38+hard*.5){var kn=['E'];if(n>=2)kn.push('o');if(n>=3)kn.push('m','f');if(n>=4)kn.push('k');var kc=pick(kn);set(x+1+Math.floor(r()*(len-2)),kc==='f'?h-4:h-1,kc)}
+    else if(n>=3&&len>=5&&r()<.3+hard*.3)set(x+len-1,h-1,'Q');
+    if(len>=7&&i&&!chest&&r()<.5){var lw=2+Math.floor(r()*3);for(k=0;k<lw;k++)set(x+1+k,h-3,'=')}
+    if(i&&!chest&&n>=2&&r()<.22+hard*.35)set(mid,h-4,'V');
+    if(n>=4&&len>=6&&!chest&&r()<.28+hard*.3)set(mid,1,'P');
+    if(n>=6&&i&&!chest&&r()<.18+hard*.25)set(x+1,1,'T');
+    x+=len;
+  }
+  function gap(){
+    var bridge=n>=2&&r()<.08+hard*.25,big=!bridge&&n>=2&&r()<.3,g=bridge?5:big?6:Math.min(3,2+(r()<.25+hard*.5?1:0)),k;
+    for(k=0;k<g;k++){set(x+k,13,'~');if(bridge)set(x+k,h,'#')}
+    if(big)set(x+2,h,r()<.5?'M':'N');
+    x+=g;
+    h=clamp(h+pick([-2,-1,-1,0,0,1,1,2]),6,12);
+  }
+  while(x<C-60){if(i>0&&r()<.92)special();if(i>2&&r()<.3)special();run();gap();i++}
+  fill(x,9,h);
+  set(x+5,h-1,'G');
+  return m;
+}
+function bossMap(f){
+  var m=grid(34);
+  for(var x=0;x<34;x++)for(var y=11;y<15;y++)m[y][x]='=';
+  [24,25,26].forEach(function(c){m[8][c]='='});[7,8,9].forEach(function(c){m[8][c]='#'});
+  m[10][2]='S';m[10][22]=f?'F':'B';m[10][30]='G';
+  if(!f){m[11][13]='%';m[11][14]='%';m[12][13]='H';m[12][14]='H';m[12][15]='c'}
+  else{for(var c=12;c<15;c++)m[9][c]='=';m[10][12]='z';m[10][13]='c';m[10][14]='='}
+  return m;
+}
+function load(n){
+  theme=n<=5?'winter':'egypt';
+  var m=(n===5||n===10)?bossMap(n===10):gen(n);
+  plats=[];en=[];chests=[];hz=[];pits=[];cans=[];shots=[];parts=[];vines=[];holes=[];fakes=[];goal=null;boss=null;mapW=m[0].length*T;
+  for(var y=0;y<15;y++)for(var x=0;x<m[0].length;x++){
+    var c=m[y][x],px=x*T,py=y*T;
+    if(c==='='||c==='~'){
+      var k=1;while(m[y][x+k]===c)k++;
+      for(var j=0;j<k;j++)m[y][x+j]=' ';
+      if(c==='=')plats.push({t:'w',x:px,y:py,w:k*T,h:T});else pits.push({x:px,y:py,w:k*T});
+      continue;
+    }
+    if(c==='S'){P.x=px+8;P.y=py+4}
+    else if(c==='C')chests.push({x:px+4,y:py+8,w:32,h:32,o:0});
+    else if(c==='G')goal={x:px,y:py-40,w:T,h:80};
+    else if(c==='o')en.push({t:'o',x:px+6,y:py+12,w:28,h:28,vx:0,vy:0,hp:1,inv:0,tm:x%60,f:1});
+    else if(c==='m')en.push({t:'m',x:px+5,y:py,w:30,h:40,vx:0,vy:0,hp:1,inv:0,tm:60+x%40,f:-1});
+    else if(c==='k')en.push({t:'k',x:px+2,y:py+8,w:36,h:32,vx:0,vy:0,hp:1,inv:0,tm:0,f:1,cd:0});
+    else if(c==='f')en.push({t:'f',x:px+3,y:py+6,w:34,h:28,bx:px+3,by:py+6,vx:0,vy:0,hp:1,inv:0,tm:0,f:1,mode:0,ph:x});
+    else if(c==='E')en.push({t:'g',x:px+5,y:py,w:30,h:40,vx:(x%2?1:-1)*(1+lvl*.1),vy:0,hp:1,inv:0});
+    else if(c==='B'||c==='F'){boss={t:c==='B'?'b1':'b2',x:px,y:py-16,w:44,h:56,vx:0,vy:0,hp:c==='B'?5:8,mhp:c==='B'?5:8,inv:0,tm:0,air:0};en.push(boss)}
+    else if(c==='V')hz.push({t:'v',x:px+10,y:py,ox:px+10,oy:py,w:20,h:44,vy:0,f:0,cd:0});
+    else if(c==='P'){var gy=y+1;while(gy<15&&m[gy][x]!=='=')gy++;hz.push({t:'p',ax:px+20,ay:T,L:gy*T-60,ph:x,bx:0,by:0})}
+    else if(c==='T')hz.push({t:'b',x:px+4,w:32,ph:x*13});
+    else if(c==='z')fakes.push({x:px,y:py});
+    else if(c==='H')holes.push({x:px,y:py,w:T,h:T});
+    else if(c==='c'){chests.push({x:px+4,y:py+8,w:32,h:32,o:0});holes.push({x:px,y:py,w:T,h:T})}
+    else if(c==='%')plats.push({t:'c',x:px,y:py,w:T,h:T,s:0,tm:0,off:0,perm:1});
+    else if(c==='#')plats.push({t:'c',x:px,y:py,w:T,h:T,s:0,tm:0,off:0});
+    else if(c==='I')vines.push({x:px+10,y:py,w:20,h:T});
+    else if(c==='M')plats.push({t:'m',x:px,y:py,w:80,h:20,sx:px,dx:0});
+    else if(c==='N')plats.push({t:'m',x:px,y:py,w:80,h:20,sx:px,sy:py,vert:1,dx:0,dy:0});
+    else if(c==='U')plats.push({t:'b',x:px+4,y:py+24,w:32,h:16});
+    else if(c==='Q'){cans.push({x:px,y:py,tm:60+x%50});plats.push({t:'w',x:px,y:py,w:T,h:T})}
+  }
+  plats.push({t:'w',x:-40,y:-600,w:40,h:2400},{t:'w',x:mapW,y:-600,w:40,h:2400});
+  plats.forEach(function(p){if(p.t==='w')p.top=!plats.some(function(q){return q!==p&&q.t==='w'&&q.y+q.h===p.y&&q.x<p.x+p.w&&q.x+q.w>p.x})});
+  P.vx=P.vy=0;P.inv=0;P.dash=0;P.lock=0;P.gp=null;P.climb=0;P.vc=0;P.ab={dj:0,wj:0,dash:0,glide:0};P.safe={x:P.x,y:P.y};cam=0;banner=170;
+}
+
+/* ---------- helpers ---------- */
+function hit(a,b){return a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y}
+function move(o,dx,dy){
+  var hx=0,gp=null,hy=0,i,p;
+  o.x+=dx;
+  for(i=0;i<plats.length;i++){p=plats[i];if(!p.off&&hit(o,p)){if(dx>0){o.x=p.x-o.w;hx=1}else if(dx<0){o.x=p.x+p.w;hx=-1}}}
+  o.y+=dy;
+  for(i=0;i<plats.length;i++){p=plats[i];if(!p.off&&hit(o,p)){if(dy>0){o.y=p.y-o.h;gp=p}else if(dy<0){o.y=p.y+p.h;hy=1}}}
+  return{hx:hx,gp:gp,hy:hy};
+}
+function spawn(x,y,col,n,s){for(var i=0;i<n;i++)parts.push({x:x,y:y,vx:(Math.random()-.5)*(s||1)*6,vy:(Math.random()-.5)*(s||1)*6,l:1,c:col})}
+function say(s){toast=s;toastT=200}
+function hurt(n,force){
+  if(P.inv>0&&!force)return;
+  P.hp--;P.inv=60;shake=10;sfx(140,'sawtooth',.25,.08);
+  if(P.hp<=0){P.hp=0;st='dead';sfx(90,'square',.8,.08)}
+}
+function die(){if(st!=='play')return;P.hp=0;st='dead';shake=10;sfx(90,'square',.8,.08)}
+function respawn(){P.x=P.safe.x;P.y=P.safe.y;P.vx=P.vy=0;P.dash=0;P.climb=0}
+function resetRun(){lvl=1;P.hp=3;P.ab={dj:0,wj:0,dash:0,glide:0};load(1);st='play'}
+function act(){
+  if(st==='title'||st==='win')resetRun();
+  else if(st==='dead'){load(lvl);P.hp=3;st='play'}
+  else if(st==='pause')st='play';
+}
+function dashNow(){if(st==='play'&&P.ab.dash&&P.canDash&&P.dash<=0){P.dash=12;P.canDash=0;sfx(620,'sine',.15)}}
+
+/* ---------- boss behaviour ---------- */
+function bossAI(e){
+  var dir=P.x<e.x?-1:1,was=e.air;
+  e.tm++;if(e.inv>0)e.inv--;
+  e.vy+=.5;
+  var q=move(e,e.vx,e.vy);
+  if(q.gp){e.vy=0;e.air=0}else e.air=1;
+  if(e.t==='b1'){
+    if(!e.air)e.vx=dir*(e.hp<3?2:1.2);
+    if(!e.air&&e.tm>100){e.vy=-13;e.vx=dir*4;e.tm=0;sfx(200,'square',.2)}
+    if(was&&!e.air){
+      shake=14;sfx(90,'sawtooth',.3,.1);
+      spawn(e.x+22,e.y+56,'#8a8f98',20,2);
+      // create traveling shockwaves upon landing
+      shots.push({x: e.x - 12, y: e.y + e.h - 24, w: 24, h: 24, vx: -5, vy: 0, shock: 1, m: 1});
+      shots.push({x: e.x + e.w - 12, y: e.y + e.h - 24, w: 24, h: 24, vx: 5, vy: 0, shock: 1, m: 1});
+    }
+  }else{
+    var d=Math.abs(P.x-e.x);
+    e.vx=d<260?-dir*1.5:d>420?dir*1.5:0;
+    if(e.tm>(e.hp<4?45:70)){e.tm=0;var a=Math.atan2(P.y+18-(e.y+20),P.x-e.x);shots.push({x:e.x+22,y:e.y+20,w:12,h:12,vx:Math.cos(a)*5,vy:Math.sin(a)*5,m:1});sfx(700,'square',.1,.05)}
+  }
+}
+
+function floorAhead(e){var ax=e.vx>0?e.x+e.w+4:e.x-4,fy=e.y+e.h+6;return plats.some(function(p){return!p.off&&ax>=p.x&&ax<p.x+p.w&&fy>=p.y&&fy<p.y+p.h})}
+function enemyAI(e){
+  var dir=P.x<e.x?-1:1,d=Math.abs(P.x-e.x),dy=Math.abs(P.y-e.y),q;
+  if(e.t==='f'){
+    e.tm++;
+    if(e.mode===0){
+      e.x+=(e.bx+Math.sin(fr*.02+e.ph)*90-e.x)*.1;e.y+=(e.by+Math.sin(fr*.05+e.ph)*14-e.y)*.1;e.f=Math.cos(fr*.02+e.ph)>0?1:-1;
+      if(e.tm>120&&d<200&&P.y>e.y&&P.y-e.y<260){e.mode=1;e.tm=0;e.dx=dir;sfx(520,'sawtooth',.1,.04)}
+    }else if(e.mode===1){e.x+=e.dx*2.2;e.y+=4;e.f=e.dx;if(e.tm>40||e.y>e.by+190){e.mode=2;e.tm=0}}
+    else{e.y-=3;if(e.y<=e.by){e.y=e.by;e.mode=0;e.tm=0}}
+    return;
+  }
+  e.vy+=.5;
+  if(e.t==='o'){e.tm++;if(e.ground&&e.tm>Math.max(40,80-lvl*4)){e.vy=-9;e.vx=dir*2.4;e.tm=0;e.f=dir;sfx(300,'triangle',.06,.04)}}
+  else if(e.t==='m'){e.f=dir;if(--e.tm<=0){e.tm=Math.max(80,160-lvl*8);if(d<460&&dy<110){shots.push({x:e.x+(dir>0?e.w:-10),y:e.y+12,w:10,h:10,vx:dir*4.5,vy:0});sfx(280,'square',.1,.05);spawn(e.x+(dir>0?e.w:0),e.y+14,'#999',5,1)}}}
+  else if(e.t==='k'){
+    if(e.cd>0)e.cd--;
+    if(e.vx===0){e.f=dir;if(!e.cd&&d<300&&dy<70){e.vx=dir*(3+lvl*.12);e.tm=100;sfx(180,'sawtooth',.2,.05)}}
+    else{if(fr%6===0)spawn(e.x+e.w/2,e.y+e.h,'#bbb',1,.5);if(--e.tm<=0){e.vx=0;e.cd=70}}
+  }
+  q=move(e,e.vx,e.vy);
+  e.ground=q.gp?1:0;if(q.gp)e.vy=0;
+  if(e.t==='o'&&(q.gp||q.hx))e.vx=0;
+  if(e.t==='k'&&e.vx!==0&&(q.hx||(q.gp&&!floorAhead(e)))){e.vx=0;e.cd=70}
+  if(e.y>H+80)e.hp=0;
+}
+/* ---------- simulation step ---------- */
+function step(){
+  var i,p,e,h,c,q;
+  for(i=0;i<plats.length;i++){p=plats[i];if(p.t==='m'){if(p.vert){var ny=p.sy+Math.sin(fr*.03)*80;p.dy=ny-p.y;p.y=ny}else{var nx=p.sx+Math.sin(fr*.03)*70;p.dx=nx-p.x;p.x=nx}}}
+  if(P.gp&&P.gp.t==='m'){P.x+=P.gp.dx;if(P.gp.dy)P.y+=P.gp.dy}
+  for(i=0;i<plats.length;i++){p=plats[i];if(p.t!=='c')continue;
+    if(p.off){if(!p.perm&&--p.tm<=0&&!hit(P,p)){p.off=0;p.s=0}}
+    else if(p.s===1){if(--p.tm<=0){p.off=1;p.tm=240;spawn(p.x+20,p.y+20,'#b89a6a',14,1.5);sfx(130,'triangle',.2,.05)}}
+    else if(P.gp===p){p.s=1;p.tm=28;sfx(220,'triangle',.05,.04)}}
+  var onV=vines.some(function(v){return hit(P,v)});
+  if(P.vc>0)P.vc--;
+  if(!P.climb&&onV&&P.vc<=0&&P.dash<=0&&(K.u||K.d)){P.climb=1;P.vx=0;P.vy=0;P.coy=0;P.jb=0;P.canDJ=1;P.canDash=1}
+  if(P.climb&&!onV)P.climb=0;
+  var mv=P.lock>0?0:K.r-K.l;
+  if(P.dash>0){P.dash--;P.vx=P.face*10;P.vy=0;if(fr%2)spawn(P.x+12,P.y+18,'#7fd0ff',1,.4)}
+  else if(P.climb){
+    if(mv){P.climb=0;P.vc=14;P.vy=-9;P.vx=mv*4.2;P.face=mv}else{P.vx=0;P.vy=(K.d-K.u)*2.6}
+  }
+  else{
+    if(P.lock>0){P.lock--;P.vx*=.97}else{P.vx+=(mv*4.2-P.vx)*(P.ground?.4:.3);if(mv)P.face=mv}
+    P.vy=Math.min(16,P.vy+.8);
+    if(!K.u&&P.vy<-4&&!(P.sp>0))P.vy*=.85;
+    if(P.ab.glide&&K.u&&P.vy>1.6&&!P.ground)P.vy=1.6;
+  }
+  var r=move(P,P.vx,P.vy);
+  P.wall=r.hx;
+  if(r.gp){if(!P.ground)sfx(180,'triangle',.05,.04);P.ground=1;P.gp=r.gp;P.vy=0;P.canDJ=1;P.canDash=1;P.coy=6}
+  else{P.ground=0;P.gp=null;P.coy--}
+  if(P.sp>0)P.sp--;
+  if(r.gp&&r.gp.t==='b'){P.vy=-19;P.ground=0;P.coy=0;P.sp=30;sfx(520,'triangle',.25,.07);spawn(P.x+12,P.y+36,'#ffd24a',12,1.2)}
+  if(r.hy)P.vy=0;
+  if(P.climb&&P.ground&&!K.u){P.climb=0;P.vc=14}
+  var slide=P.ab.wj&&!P.ground&&P.wall&&P.vy>1.5&&mv===P.wall;
+  if(slide){P.vy=1.5;P.canDash=1}
+  if(P.jb>0&&!P.climb){
+    if(P.coy>0){P.vy=-15.5;P.coy=0;P.jb=0;sfx(320,'sine',.1);spawn(P.x+12,P.y+36,'#fff',6,.6)}
+    else if(slide){P.vy=-14;P.vx=-P.wall*6;P.lock=10;P.face=-P.wall;P.jb=0;sfx(360,'sine',.1)}
+    else if(P.ab.dj&&P.canDJ){P.vy=-13;P.canDJ=0;P.jb=0;sfx(420,'sine',.1);spawn(P.x+12,P.y+36,'#7fd0ff',10,1)}
+    if(P.jb>0)P.jb--;
+  }
+  if(P.ground&&P.gp.t==='w'){if(++P.st>25)P.safe={x:P.x,y:P.y}}else P.st=0;
+  for(i=0;i<pits.length;i++){q=pits[i];if(P.x+P.w>q.x&&P.x<q.x+q.w&&P.y+P.h>q.y+10){spawn(P.x+12,q.y,theme==='winter'?'#bfe3ff':'#ffb347',20,2);sfx(110,'sawtooth',.4,.08);die();break}}
+  if(P.y>H+100)die();
+  if(P.inv>0)P.inv--;
+
+  for(i=0;i<en.length;i++){
+    e=en[i];
+    if(e.t==='g'){
+      e.vy+=.5;q=move(e,e.vx,e.vy);
+      if(q.gp)e.vy=0;
+      var ax=e.vx>0?e.x+e.w+4:e.x-4,fy=e.y+e.h+6;
+      var floor=plats.some(function(pp){return pp.t==='w'&&ax>=pp.x&&ax<pp.x+pp.w&&fy>=pp.y&&fy<pp.y+pp.h});
+      if(q.hx||(q.gp&&!floor))e.vx*=-1;
+    }else if(e.t==='b1'||e.t==='b2')bossAI(e);else enemyAI(e);
+    if(hit(P,e)){
+      var sm=e.t.charAt(0)!=='b';
+      if(P.dash>0&&sm)e.hp=0;
+      else if(P.vy>0&&P.y+P.h<e.y+e.h*.6&&!(e.inv>0)){e.hp--;P.vy=-12.5;P.canDJ=1;P.canDash=1;if(!sm)e.inv=50;spawn(e.x+e.w/2,e.y,'#fff',12,1.5);sfx(480,'square',.1)}
+      else if(!(e.inv>0&&!sm)){hurt(sm?12:20);P.vx=(P.x<e.x?-1:1)*6;P.vy=-6;P.lock=8}
+    }
+  }
+  for(i=0;i<en.length;i++)if(en[i].hp<=0){
+    e=en[i];var sm2=e.t.charAt(0)!=='b';spawn(e.x+e.w/2,e.y+e.h/2,sm2?'#c33':'#ffd24a',sm2?20:50,3);shake=sm2?4:12;sfx(150,'sawtooth',.4,.08);
+    if(e===boss){boss=null;say('The way is open')}
+  }
+  en=en.filter(function(x){return x.hp>0});
+
+  for(i=0;i<cans.length;i++){c=cans[i];if(--c.tm<=0){c.tm=Math.max(70,150-lvl*8);if(Math.abs(P.x-c.x)<520){var d=P.x<c.x?-1:1;shots.push({x:d>0?c.x+T+2:c.x-14,y:c.y+14,w:10,h:10,vx:d*4,vy:0});sfx(250,'square',.1,.05);spawn(c.x+(d>0?T:0),c.y+18,'#999',6,1)}}}
+  for(i=shots.length-1;i>=0;i--){
+    var s=shots[i];s.x+=s.vx;s.y+=s.vy;
+    if(hit(P,s)){hurt(s.m?15:12);shots.splice(i,1);continue}
+    // Shockwaves ignore perfectly level wall collisions to glide across the ground
+    if(Math.abs(s.x-P.x)>900||s.y<-100||s.y>H+50||plats.some(function(pp){return pp.t==='w'&&!s.shock&&hit(s,pp)})){spawn(s.x,s.y,'#ffd24a',4,1);shots.splice(i,1)}
+  }
+  for(i=0;i<hz.length;i++){
+    h=hz[i];
+    if(h.t==='v'){
+      if(h.cd>0)h.cd--;
+      if(!h.f&&!h.cd&&Math.abs(P.x+12-h.x-10)<48+lvl*5&&P.y>h.y){h.f=1;sfx(600,'triangle',.1)}
+      if(h.f){h.vy+=.5+lvl*.04;h.y+=h.vy;if(h.y>H||plats.some(function(pp){return pp.t==='w'&&hit(h,pp)})){spawn(h.x+10,h.y+30,'#cde',8,1);h.y=h.oy;h.vy=0;h.f=0;h.cd=200-lvl*5}}
+      if(hit(P,h))hurt(20);
+    }else if(h.t==='p'){
+      var a=Math.sin(fr*(.025+lvl*.002)+h.ph)*(.55+lvl*.02);h.bx=h.ax+Math.sin(a)*h.L;h.by=h.ay+Math.cos(a)*h.L;
+      if(hit(P,{x:h.bx-18,y:h.by-18,w:36,h:36}))hurt(20);
+    }else if(h.t==='b'){
+      var cyc=240-lvl*10, cy=(fr+h.ph)%cyc;h.s=cy<(cyc*.5)?0:cy<(cyc*.7)?1:2;
+      if(h.s===2&&P.x+P.w>h.x&&P.x<h.x+h.w)hurt(20);
+    }
+  }
+  for(i=0;i<chests.length;i++){
+    c=chests[i];
+    if(!c.o&&hit(P,c)){
+      c.o=1;spawn(c.x+16,c.y+16,'#ffd24a',40,3);sfx(500,'square',.4,.08);
+      var g=GEAR.filter(function(z){return z[0]===LV[lvl-1]})[0];
+      P.ab[g[0]]=1;say('Secret! '+g[1]+' for this level'+(g[0]==='dash'?' (Z or Shift)':g[0]==='glide'?' (hold jump)':''));
+    }
+  }
+  for(i=parts.length-1;i>=0;i--){q=parts[i];q.x+=q.vx;q.y+=q.vy;q.l-=.03;if(q.l<=0)parts.splice(i,1)}
+  for(i=0;i<flakes.length;i++){q=flakes[i];q.y+=q.v*(theme==='winter'?1:.4);q.x-=theme==='winter'?1:3+q.v;if(q.y>H)q.y=-5;if(q.x<0)q.x=W}
+  if(goal&&!boss&&hit(P,goal)){
+    sfx(660,'sine',.3,.08);
+    if(lvl<10){lvl++;P.hp=Math.min(3,P.hp+1);load(lvl)}else st='win';
+  }
+  if(toastT>0)toastT--;
+  if(banner>0)banner--;
+}
+
+/* ---------- drawing ---------- */
+function rr(x,y,w,h,r){ctx.beginPath();ctx.roundRect(x,y,w,h,r||4);ctx.fill()}
+function circ(x,y,r){ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill()}
+function hsh(k){var v=Math.sin(k*12.9898)*43758.5453;return v-Math.floor(v)}
+function ry(wx,base,amp){return base-(Math.sin(wx*.004)+Math.sin(wx*.011+1.3)*.5+Math.sin(wx*.027+2)*.25)*amp}
+function ridge(sp,base,amp,col,cap,seed){
+  var x;ctx.beginPath();ctx.moveTo(0,H);
+  for(x=0;x<=W;x+=10)ctx.lineTo(x,ry(x+cam*sp+seed,base,amp));
+  ctx.lineTo(W,H);ctx.fillStyle=col;ctx.fill();
+  if(cap){ctx.strokeStyle=cap;ctx.lineWidth=3;ctx.beginPath();for(x=0;x<=W;x+=10)ctx.lineTo(x,ry(x+cam*sp+seed,base,amp));ctx.stroke()}
+}
+function forest(sp,base,col,sz,win){
+  var step=48,o=Math.floor(cam*sp/step),k,t,x,hh;ctx.fillStyle=col;ctx.strokeStyle=col;
+  for(k=o-1;k<o+W/step+3;k++){
+    x=k*step-cam*sp+hsh(k)*24;hh=sz*(.7+hsh(k+9)*.7);
+    if(win){ctx.fillRect(x-2,base-6,4,8);for(t=0;t<3;t++){var tp=base-hh+t*hh*.26;ctx.beginPath();ctx.moveTo(x,tp);ctx.lineTo(x-hh*(.2+t*.09),tp+hh*.42);ctx.lineTo(x+hh*(.2+t*.09),tp+hh*.42);ctx.fill()}}
+    else{ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(x,base);ctx.quadraticCurveTo(x+8,base-hh*.5,x+4,base-hh);ctx.stroke();ctx.lineWidth=3;for(t=-2;t<=2;t++){ctx.beginPath();ctx.moveTo(x+4,base-hh);ctx.quadraticCurveTo(x+4+t*12,base-hh-14+Math.abs(t)*4,x+4+t*20,base-hh+10+Math.abs(t)*7);ctx.stroke()}}
+  }
+}
+function bg(){
+  var i,x,g;
+  if(theme==='winter'){
+    g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#070d1f');g.addColorStop(.5,'#1b2d54');g.addColorStop(1,'#6b86b3');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+    for(i=0;i<80;i++){ctx.globalAlpha=.3+.7*Math.abs(Math.sin(fr*.03+i));ctx.fillStyle='#fff';ctx.fillRect(((hsh(i)*1200-cam*.03)%W+W)%W,hsh(i+50)*H*.55,1.6,1.6)}
+    ctx.globalAlpha=1;
+    for(i=0;i<3;i++){ctx.strokeStyle='rgba(90,255,190,'+(.05+i*.015)+')';ctx.lineWidth=34;ctx.beginPath();for(x=0;x<=W;x+=20)ctx.lineTo(x,120+i*30+Math.sin(x*.012+fr*.012+i*2)*26);ctx.stroke()}
+    g=ctx.createRadialGradient(640,110,4,640,110,90);g.addColorStop(0,'rgba(255,255,235,1)');g.addColorStop(.18,'rgba(240,244,255,.95)');g.addColorStop(1,'rgba(150,180,255,0)');ctx.fillStyle=g;ctx.fillRect(540,10,200,200);
+    for(i=0;i<5;i++){ctx.fillStyle='rgba(190,205,235,.12)';ctx.beginPath();ctx.ellipse(((i*260-cam*.05-fr*.15)%1200+1200)%1200-150,70+i*40,90,16,0,0,7);ctx.fill()}
+    ridge(.06,300,110,'#1c2d52','rgba(235,243,255,.55)',0);
+    ridge(.14,360,80,'#27406d','rgba(235,243,255,.7)',900);
+    forest(.3,455,'#14233f',110,1);
+    ridge(.22,470,40,'#2d4a78',0,400);
+    forest(.5,520,'#0d1830',95,1);
+    g=ctx.createLinearGradient(0,380,0,H);g.addColorStop(0,'rgba(210,228,255,0)');g.addColorStop(1,'rgba(210,228,255,.22)');ctx.fillStyle=g;ctx.fillRect(0,380,W,220);
+  }else{
+    g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#3a2a5c');g.addColorStop(.35,'#d9615a');g.addColorStop(.7,'#f6b878');g.addColorStop(1,'#fbe0a8');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+    for(i=0;i<40;i++){ctx.globalAlpha=.25+.4*Math.abs(Math.sin(fr*.02+i));ctx.fillStyle='#fff';ctx.fillRect(((hsh(i)*1200-cam*.02)%W+W)%W,hsh(i+50)*H*.22,1.5,1.5)}
+    ctx.globalAlpha=1;
+    g=ctx.createRadialGradient(600,170,6,600,170,200);g.addColorStop(0,'rgba(255,250,215,1)');g.addColorStop(.15,'rgba(255,226,150,.95)');g.addColorStop(1,'rgba(255,170,90,0)');ctx.fillStyle=g;ctx.fillRect(380,0,440,380);
+    for(i=0;i<4;i++){ctx.fillStyle='rgba(255,230,200,.18)';ctx.beginPath();ctx.ellipse(((i*340-cam*.05-fr*.2)%1400+1400)%1400-200,90+i*36,130,9,0,0,7);ctx.fill()}
+    for(i=-1;i<4;i++){var px=((i*520-cam*.08)%1560+1560)%1560-300-(i<0?0:0),pw=300-(i&1)*80,ph=pw*.62,by=400;
+      ctx.fillStyle='#d98c58';ctx.beginPath();ctx.moveTo(px,by);ctx.lineTo(px+pw/2,by-ph);ctx.lineTo(px+pw/2,by);ctx.fill();
+      ctx.fillStyle='#a9633a';ctx.beginPath();ctx.moveTo(px+pw/2,by-ph);ctx.lineTo(px+pw,by);ctx.lineTo(px+pw/2,by);ctx.fill()}
+    ridge(.12,420,40,'#d9a064',0,300);
+    forest(.3,470,'#6b3d22',75,0);
+    ridge(.25,500,35,'#c98c52','rgba(255,226,170,.6)',700);
+    forest(.5,545,'#4a2815',90,0);
+    g=ctx.createLinearGradient(0,360,0,520);g.addColorStop(0,'rgba(255,200,130,0)');g.addColorStop(.5,'rgba(255,215,160,.16)');g.addColorStop(1,'rgba(255,200,130,0)');ctx.fillStyle=g;ctx.fillRect(0,360,W,160);
+  }
+  ctx.fillStyle=theme==='winter'?'rgba(255,255,255,.85)':'rgba(240,210,160,.7)';
+  for(i=0;i<flakes.length;i++)ctx.fillRect(flakes[i].x,flakes[i].y,flakes[i].s,flakes[i].s);
+}
+function drawWall(p,win){
+  var x=p.x,y=p.y,w=p.w,h=p.h,n=Math.max(1,Math.round(w/T)),k,tx,hv,px,g=ctx.createLinearGradient(0,y,0,y+Math.min(h,T));
+  if(p.bot===undefined)p.bot=!plats.some(function(q){return q!==p&&q.t==='w'&&q.y===p.y+p.h&&q.x<p.x+p.w&&q.x+q.w>p.x});
+  if(win){g.addColorStop(0,'#aacde2');g.addColorStop(1,'#6e95ae')}else{g.addColorStop(0,'#d29d60');g.addColorStop(1,'#a9713e')}
+  ctx.fillStyle=g;ctx.fillRect(x,y,w,h);
+  for(k=0;k<n;k++){
+    tx=x+k*T;hv=hsh(tx*.07+y*.13);
+    ctx.strokeStyle=win?'rgba(20,50,80,.3)':'rgba(70,35,10,.32)';ctx.lineWidth=1.5;
+    ctx.strokeRect(tx+.75,y+.75,T-1.5,Math.min(h,T)-1.5);
+    ctx.beginPath();ctx.moveTo(tx+T/2+(hv>.5?9:-9),y);ctx.lineTo(tx+T/2+(hv>.5?9:-9),y+T/2);ctx.moveTo(tx,y+T/2);ctx.lineTo(tx+T,y+T/2);ctx.stroke();
+    if(hv<.16){ctx.beginPath();ctx.moveTo(tx+8,y+T-4);ctx.lineTo(tx+16,y+T/2+4);ctx.lineTo(tx+12,y+T/2-6);ctx.stroke()}
+    else if(hv>.88){if(win){ctx.fillStyle='rgba(255,255,255,.65)';circ(tx+12,y+12,2.2);circ(tx+27,y+27,1.6)}else{ctx.fillStyle='rgba(80,40,10,.45)';ctx.fillRect(tx+18,y+9,3,18);ctx.fillRect(tx+12,y+14,15,3);ctx.fillRect(tx+15,y+27,9,2)}}
+    else if(hv>.7){ctx.fillStyle=win?'rgba(255,255,255,.14)':'rgba(255,230,170,.16)';ctx.fillRect(tx+3,y+3,T-6,5)}
+  }
+  if(p.top){
+    ctx.fillStyle=win?'#f7fbff':'#f1d49c';ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+w,y);
+    for(px=x+w;px>=x;px-=8)ctx.lineTo(px,y+7+hsh(px*.11)*7);ctx.fill();
+    ctx.fillStyle=win?'rgba(120,170,220,.35)':'rgba(190,130,70,.4)';ctx.fillRect(x,y+13,w,2);
+  }
+  if(p.bot){
+    ctx.fillStyle='rgba(0,0,0,.16)';ctx.fillRect(x,y+h-5,w,5);
+    if(win)for(px=x+6;px<x+w-6;px+=13)if(hsh(px)>.45){ctx.fillStyle='#e8f6ff';ctx.beginPath();ctx.moveTo(px-3,y+h);ctx.lineTo(px+3,y+h);ctx.lineTo(px,y+h+7+hsh(px+1)*13);ctx.fill()}
+  }
+}
+function person(x,y,w,h,f,k){
+  ctx.save();ctx.translate(x+w/2,y+h/2);ctx.scale(f,1);ctx.translate(-w/2,-h/2);
+  if(k==='w'){ctx.fillStyle='#14305e';rr(2,10,w-4,h-10);ctx.fillStyle='#ece8dc';ctx.fillRect(w/2-3,11,6,h-18);ctx.fillStyle='#f0cfa8';circ(w/2,6,7);ctx.fillStyle='#16161a';ctx.beginPath();ctx.moveTo(-3,3);ctx.lineTo(w/2,-9);ctx.lineTo(w+3,3);ctx.fill();ctx.fillStyle='#e0b43a';circ(w/2,-1,1.8)}
+  else if(k==='m'){ctx.fillStyle='#5a3b22';rr(w-4,-6,4,h+6,2);ctx.fillStyle='#c9a46b';rr(0,10,w,h-10);ctx.fillStyle='#8a5a2b';ctx.fillRect(0,22,w,4);ctx.fillStyle='#d9b184';circ(w/2,6,7);ctx.fillStyle='#eee';ctx.beginPath();ctx.moveTo(w/2-7,6);ctx.quadraticCurveTo(w/2,26,w/2+7,6);ctx.fill()}
+  else if(k==='r'){ctx.fillStyle='#9a1b1b';rr(3,10,w-6,h-10);ctx.fillStyle='#eee';ctx.fillRect(w/2-1,10,2,h-12);ctx.fillStyle='#f0cfa8';circ(w/2,6,6);ctx.fillStyle='#111';ctx.fillRect(w/2-6,-8,12,12);ctx.fillStyle='#5a3b22';ctx.fillRect(w/2,16,w/2+12,3);ctx.fillStyle='#bbb';ctx.fillRect(w+10,15,8,2)}
+  else if(k==='e'){ctx.fillStyle='#eee';rr(3,10,w-6,h-10);ctx.fillStyle='#d2a679';circ(w/2,6,6);ctx.fillStyle='#e0b43a';ctx.beginPath();ctx.moveTo(w/2-8,-4);ctx.lineTo(w/2+8,-4);ctx.lineTo(w/2+9,10);ctx.lineTo(w/2-9,10);ctx.fill();ctx.fillStyle='#5a3b22';ctx.fillRect(w/2+2,-10,3,h+12);ctx.fillStyle='#ccc';ctx.beginPath();ctx.moveTo(w/2+3,-16);ctx.lineTo(w/2+6,-10);ctx.lineTo(w/2,-10);ctx.fill()}
+  else if(k==='b1'){ctx.fillStyle='#8b1a2b';rr(0,10,w,h-10,5);ctx.fillStyle='#f4f1e8';ctx.fillRect(2,10,w-4,8);ctx.fillStyle='#222';for(var d=6;d<w-4;d+=9)ctx.fillRect(d,12,2,4);ctx.fillStyle='#e0b43a';ctx.fillRect(w/2-3,18,6,h-18);ctx.fillStyle='#f0cfa8';circ(w/2,4,10);ctx.fillStyle='#e0b43a';ctx.beginPath();ctx.moveTo(w/2-11,-4);ctx.lineTo(w/2-11,-16);ctx.lineTo(w/2-5,-9);ctx.lineTo(w/2,-18);ctx.lineTo(w/2+5,-9);ctx.lineTo(w/2+11,-16);ctx.lineTo(w/2+11,-4);ctx.fill()}
+  else if(k==='b2'){ctx.fillStyle='#e0b43a';rr(2,10,w-4,h-10);ctx.fillStyle='#2a6fd0';ctx.fillRect(w/2-4,10,8,h-10);ctx.fillStyle='#a0663a';circ(w/2,4,9);ctx.fillStyle='#2a6fd0';ctx.beginPath();ctx.moveTo(w/2-13,-8);ctx.lineTo(w/2+13,-8);ctx.lineTo(w/2+15,16);ctx.lineTo(w/2-15,16);ctx.fill();ctx.fillStyle='#e0b43a';ctx.fillRect(w/2-10,-8,20,5);ctx.fillRect(w/2+8,-14,4,h+16)}
+  ctx.restore();
+}
+function los(ax,ay,bx,by){
+  var st=Math.ceil(Math.max(Math.abs(bx-ax),Math.abs(by-ay))/8),k,j,px,py,p;
+  for(k=1;k<st;k++){px=ax+(bx-ax)*k/st;py=ay+(by-ay)*k/st;
+    for(j=0;j<plats.length;j++){p=plats[j];if(!p.off&&p.t!=='m'&&px>=p.x&&px<p.x+p.w&&py>=p.y&&py<p.y+p.h)return false}}
+  return true;
+}
+function drawEnemy(e,win){
+  var f=e.f||(e.vx<0?-1:1),w=e.w,h=e.h;
+  if(e.t==='g'){person(e.x,e.y,w,h,e.vx<0?-1:1,win?'r':'e');return}
+  if(e.t.charAt(0)==='b'){person(e.x,e.y,w,h,e.vx<0?-1:1,e.t);return}
+  ctx.save();ctx.translate(e.x+w/2,e.y+h/2);ctx.scale(f,1);ctx.translate(-w/2,-h/2);
+  if(e.t==='o'){
+    if(win){ctx.fillStyle='#6b5a3a';rr(0,8,w,h-8);ctx.fillStyle='#f0cfa8';circ(w/2+3,8,6);ctx.fillStyle='#2b2b2b';ctx.fillRect(w/2-4,-2,14,6)}
+    else{ctx.fillStyle='#4f9d3a';ctx.beginPath();ctx.ellipse(w/2,h/2+2,w/2,h/2-2,0,0,7);ctx.fill();ctx.fillStyle='#fff';circ(w-8,6,4);circ(w-18,6,4);ctx.fillStyle='#000';circ(w-7,6,2);circ(w-17,6,2)}
+  }else if(e.t==='m'){
+    ctx.fillStyle=win?'#3a4a5c':'#c9a46b';rr(3,10,w-6,h-10);ctx.fillStyle='#f0cfa8';circ(w/2,6,6);
+    if(win){ctx.fillStyle='#111';ctx.fillRect(w/2-6,-6,12,8);ctx.fillStyle='#5a3b22';ctx.fillRect(w/2,16,w/2+16,3)}
+    else{ctx.fillStyle='#e0b43a';ctx.fillRect(w/2-7,0,14,3);ctx.strokeStyle='#5a3b22';ctx.lineWidth=3;ctx.beginPath();ctx.arc(w+4,20,16,-1.2,1.2);ctx.stroke()}
+  }else if(e.t==='k'){
+    ctx.fillStyle=win?'#2a2420':'#7a4a24';rr(0,6,w,h-6,6);ctx.fillRect(w-10,2,12,12);
+    ctx.fillStyle=win?'#9a1b1b':'#eee';ctx.beginPath();ctx.moveTo(w-4,2);ctx.lineTo(w+4,-6);ctx.lineTo(w,4);ctx.fill();
+    ctx.fillStyle='#fff';circ(w-2,8,2);ctx.fillStyle='#111';ctx.fillRect(5,h-4,6,4);ctx.fillRect(w-12,h-4,6,4);
+  }else if(e.t==='f'){
+    var fl=Math.sin(fr*.4)*8;
+    ctx.fillStyle=win?'#111':'#7d8f2a';ctx.beginPath();ctx.ellipse(w/2,h/2,10,5,0,0,7);ctx.fill();
+    ctx.beginPath();ctx.moveTo(w/2-4,h/2);ctx.lineTo(w/2-14,h/2-6-fl);ctx.lineTo(w/2+4,h/2-2);ctx.fill();
+    ctx.beginPath();ctx.moveTo(w/2,h/2);ctx.lineTo(w/2+10,h/2-8+fl);ctx.lineTo(w/2+10,h/2-1);ctx.fill();
+    ctx.fillStyle='#e33';circ(w/2+8,h/2-1,1.8);
+  }
+  ctx.restore();
+}
+function tileDraw(x,y,win){drawWall({x:x,y:y,w:T,h:T,top:0,bot:0},win)}
+function world(){
+  var i,p,e,h,c,sk=shake>0?(Math.random()-.5)*shake:0;
+  ctx.save();ctx.translate(-Math.round(cam)+sk,sk);
+  var L=cam-120,R=cam+W+120,win=theme==='winter';
+  for(i=0;i<chests.length;i++){c=chests[i];c.vis=Math.abs(P.x-c.x)<170&&Math.abs(P.y-c.y)<170&&los(P.x+12,P.y+18,c.x+16,c.y+16)}
+  for(i=0;i<holes.length;i++){var o=holes[i],seen=chests.some(function(cc){return cc.vis&&Math.abs(cc.x-o.x)<130&&Math.abs(cc.y-o.y)<50});
+    if(seen){ctx.fillStyle=win?'#6f8fa3':'#7d5230';ctx.fillRect(o.x,o.y,T,T)}else tileDraw(o.x,o.y,win)}
+  for(i=0;i<fakes.length;i++){var o2=fakes[i];ctx.globalAlpha=hit(P,{x:o2.x,y:o2.y,w:T,h:T})?.35:1;tileDraw(o2.x,o2.y,win);ctx.globalAlpha=1}
+  for(i=0;i<plats.length;i++){
+    p=plats[i];if(p.x+p.w<L||p.x>R)continue;
+    if(p.t==='c'){if(p.off)continue;if(p.perm&&p.s===0){drawWall({x:p.x,y:p.y,w:p.w,h:p.h,top:1,bot:0},win);continue}var sh=p.s===1?(Math.random()-.5)*3:0;ctx.fillStyle=p.perm?(win?'#b4d2e3':'#b9804a'):(win?'#9fc0d3':'#a8793f');ctx.fillRect(p.x+sh,p.y,p.w,p.h);ctx.strokeStyle=p.perm?'rgba(0,0,0,.06)':'rgba(0,0,0,.4)';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(p.x+sh+8,p.y);ctx.lineTo(p.x+sh+20,p.y+18);ctx.lineTo(p.x+sh+12,p.y+40);ctx.moveTo(p.x+sh+20,p.y+18);ctx.lineTo(p.x+sh+34,p.y+26);ctx.stroke();ctx.fillStyle=win?'#e8f4fb':'#d8b27a';ctx.fillRect(p.x+sh,p.y,p.w,5);continue}
+    if(p.t==='b'){ctx.fillStyle='#c0392b';ctx.fillRect(p.x,p.y,p.w,5);ctx.strokeStyle='#e8e8e8';ctx.lineWidth=3;ctx.beginPath();for(var z=0;z<4;z++){ctx.moveTo(p.x+6,p.y+6+z*3);ctx.lineTo(p.x+p.w-6,p.y+8+z*3)}ctx.stroke();ctx.fillStyle='#555';ctx.fillRect(p.x+2,p.y+14,p.w-4,2);continue}
+    if(p.t==='m'){ctx.fillStyle=win?'#8fb4cc':'#a8703d';ctx.fillRect(p.x,p.y,p.w,p.h);ctx.fillStyle='#3a8f4a';ctx.fillRect(p.x,p.y,p.w,5);ctx.fillStyle='#222';circ(p.x+p.w/2,p.y+12,4);continue}
+    drawWall(p,win);
+  }
+  for(i=0;i<pits.length;i++){
+    p=pits[i];if(p.x+p.w<L||p.x>R)continue;
+    ctx.fillStyle=win?'rgba(30,100,190,.92)':'rgba(225,70,20,.94)';
+    ctx.beginPath();ctx.moveTo(p.x,H);
+    for(var x=p.x;x<=p.x+p.w;x+=8)ctx.lineTo(x,p.y+6+Math.sin(x*.06+fr*.08)*4);
+    ctx.lineTo(p.x+p.w,H);ctx.fill();
+    ctx.strokeStyle=win?'rgba(220,240,255,.8)':'rgba(255,220,90,.9)';ctx.lineWidth=3;ctx.beginPath();
+    for(x=p.x;x<=p.x+p.w;x+=8){var yy=p.y+6+Math.sin(x*.06+fr*.08)*4;x===p.x?ctx.moveTo(x,yy):ctx.lineTo(x,yy)}
+    ctx.stroke();
+  }
+  for(i=0;i<vines.length;i++){var v=vines[i];if(v.x+v.w<L||v.x>R)continue;
+    ctx.strokeStyle='#2e7d32';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(v.x+10+Math.sin(fr*.03+v.y*.05)*2,v.y);ctx.lineTo(v.x+10+Math.sin(fr*.03+v.y*.05+1)*2,v.y+T);ctx.stroke();
+    ctx.fillStyle='#4caf50';ctx.beginPath();ctx.ellipse(v.x+3,v.y+12,7,3,-.6,0,7);ctx.fill();ctx.beginPath();ctx.ellipse(v.x+17,v.y+28,7,3,.6,0,7);ctx.fill()}
+  for(i=0;i<cans.length;i++){c=cans[i];ctx.fillStyle='#2a2d33';rr(c.x,c.y,T,T,5);ctx.fillStyle='#0c0d10';ctx.fillRect(c.x-6,c.y+13,T+12,14)}
+  for(i=0;i<hz.length;i++){
+    h=hz[i];
+    if(h.t==='v'){
+      // Attach a solid block above the falling icicle
+      ctx.fillStyle = win ? '#aacde2' : '#d29d60';
+      ctx.fillRect(h.x - 6, h.oy - 8, 32, 12);
+      ctx.fillStyle = win ? '#8fb4cc' : '#a9713e';
+      ctx.fillRect(h.x - 4, h.oy - 2, 28, 4);
+
+      var wg = ctx.createLinearGradient(h.x, h.y, h.x, h.y+44);
+      wg.addColorStop(0, win ? '#fff' : '#f0cfa8');
+      wg.addColorStop(1, win ? '#6e95ae' : '#8a5a2b');
+      ctx.fillStyle = wg;
+      ctx.beginPath();
+      ctx.moveTo(h.x, h.y);
+      ctx.lineTo(h.x+20, h.y);
+      ctx.lineTo(h.x+16, h.y+18);
+      ctx.lineTo(h.x+22, h.y+28);
+      ctx.lineTo(h.x+10, h.y+44);
+      ctx.lineTo(h.x+2, h.y+26);
+      ctx.lineTo(h.x+6, h.y+16);
+      ctx.fill();
+    }
+    else if(h.t==='p'){
+      ctx.strokeStyle=win?'#8fb4cc':'#6b3d22';ctx.lineWidth=4;
+      ctx.beginPath();ctx.moveTo(h.ax,h.ay);ctx.lineTo(h.bx,h.by);ctx.stroke();
+      ctx.fillStyle=win?'#7fd8ff':'#8b1a1a';circ(h.bx,h.by,18);
+      ctx.fillStyle=win?'#fff':'#ffd24a';
+      for(var s=0;s<8;s++){
+        var sa=s*Math.PI/4+fr*.03;
+        ctx.beginPath();
+        ctx.moveTo(h.bx+Math.cos(sa)*16,h.by+Math.sin(sa)*16);
+        ctx.lineTo(h.bx+Math.cos(sa+.2)*12,h.by+Math.sin(sa+.2)*12);
+        ctx.lineTo(h.bx+Math.cos(sa)*25,h.by+Math.sin(sa)*25);
+        ctx.lineTo(h.bx+Math.cos(sa-.2)*12,h.by+Math.sin(sa-.2)*12);
+        ctx.fill();
+      }
+      ctx.fillStyle='#fff';circ(h.bx,h.by,6);
+    }
+    else if(h.t==='b'){
+      ctx.fillStyle='#222';ctx.fillRect(h.x-4,0,h.w+8,T);
+      if(h.s===1){
+        ctx.fillStyle=win?'rgba(255,100,100,.3)':'rgba(255,60,60,.3)';
+        ctx.fillRect(h.x+6,T,h.w-12,H);
+        ctx.fillStyle=win?'rgba(255,100,100,.8)':'rgba(255,60,60,.8)';
+        for(var py=0;py<H;py+=40)ctx.fillRect(h.x+12,T+((py-fr*2)%H+H)%H,h.w-24,8);
+      }
+      else if(h.s===2){
+        var lg = ctx.createLinearGradient(h.x, T, h.x+h.w, T);
+        lg.addColorStop(0, win?'rgba(110,230,255,.9)':'rgba(255,90,30,.9)');
+        lg.addColorStop(.5, '#fff');
+        lg.addColorStop(1, win?'rgba(110,230,255,.9)':'rgba(255,90,30,.9)');
+        ctx.fillStyle=lg;ctx.fillRect(h.x,T,h.w,H);
+        ctx.fillStyle='#fff';ctx.fillRect(h.x+8,T,h.w-16,H);
+      }
+    }
+  }
+  for(i=0;i<chests.length;i++){
+    c=chests[i];if(!c.vis)continue;
+    if(!c.o){ctx.fillStyle='#7a4a1f';rr(c.x,c.y,c.w,c.h,3);ctx.fillStyle='#ffd24a';ctx.fillRect(c.x,c.y+8,c.w,4);ctx.fillRect(c.x+12,c.y+12,8,8)}
+    else{ctx.fillStyle='#4a2d12';ctx.fillRect(c.x,c.y+14,c.w,c.h-14)}
+  }
+  if(goal){
+    var g=.35+Math.abs(Math.sin(fr*.05))*.4;
+    ctx.fillStyle=boss?'rgba(120,120,130,.6)':'rgba(255,215,0,'+g+')';ctx.fillRect(goal.x,goal.y,goal.w,goal.h);
+    ctx.fillStyle='#fff';ctx.font='16px Georgia';ctx.textAlign='center';ctx.fillText(boss?'Locked':'Exit',goal.x+20,goal.y-8);ctx.textAlign='left';
+  }
+  for(i=0;i<en.length;i++){
+    e=en[i];if(e.inv>0&&fr%6<3)continue;
+    drawEnemy(e,win);
+  }
+  for(i=0;i<shots.length;i++){
+    p=shots[i];
+    if (p.shock) {
+      // Draw traveling shockwaves differently
+      ctx.fillStyle = win ? '#e8f4fb' : '#f0cfa8';
+      ctx.beginPath(); ctx.moveTo(p.x+p.w/2, p.y); ctx.lineTo(p.x+p.w, p.y+p.h); ctx.lineTo(p.x, p.y+p.h); ctx.fill();
+      ctx.fillStyle = win ? '#6e95ae' : '#d29d60';
+      ctx.beginPath(); ctx.moveTo(p.x+p.w/2, p.y+6); ctx.lineTo(p.x+p.w-6, p.y+p.h); ctx.lineTo(p.x+6, p.y+p.h); ctx.fill();
+    } else {
+      ctx.fillStyle=p.m?'#9b3bff':'#1a1a1a';circ(p.x+p.w/2,p.y+p.h/2,p.w/2);
+      ctx.fillStyle=p.m?'#ff7bff':'#ff7a1a';circ(p.x+p.w/2,p.y+p.h/2,p.w/4);
+    }
+  }
+  if(!(P.inv>0&&fr%6<3))person(P.x,P.y,P.w,P.h,P.face,win?'w':'m');
+  for(i=0;i<parts.length;i++){p=parts[i];ctx.globalAlpha=Math.max(0,p.l);ctx.fillStyle=p.c;ctx.fillRect(p.x,p.y,3,3)}
+  ctx.globalAlpha=1;
+  ctx.restore();
+  if(shake>0){shake*=.8;if(shake<.5)shake=0}
+}
+function text(s,x,y,size,col,al){ctx.font=size+'px Georgia, serif';ctx.fillStyle=col||'#fff';ctx.textAlign=al||'center';ctx.fillText(s,x,y);ctx.textAlign='left'}
+function hud(){
+  ctx.fillStyle='rgba(0,0,0,.45)';ctx.fillRect(12,12,214,58);
+  for(var hh=0;hh<3;hh++)text('♥',20+hh*28,56,28,hh<P.hp?'#e04848':'#4a4a4a','left');
+  text('Level '+lvl,20,30,14,'#fff','left');
+  var g=GEAR.filter(function(z){return P.ab[z[0]]}).map(function(z){return z[1]}).join(' · ');
+  text(g||'Find the secret chest for a power',20,66,11,'#ffd24a','left');
+  if(boss){ctx.fillStyle='rgba(0,0,0,.5)';ctx.fillRect(W/2-120,14,240,18);ctx.fillStyle='#c33';ctx.fillRect(W/2-118,16,236*boss.hp/boss.mhp,14);text(boss.t==='b1'?'King of England':'Pharaoh',W/2,46,13,'#fff')}
+  if(banner>0){ctx.globalAlpha=Math.min(1,banner/40);ctx.fillStyle='rgba(0,0,0,.55)';ctx.fillRect(0,230,W,90);text('Level '+lvl,W/2,262,18,'#d2b48c');text(NAMES[lvl-1],W/2,300,32);ctx.globalAlpha=1}
+  if(toastT>0){ctx.globalAlpha=Math.min(1,toastT/30);ctx.fillStyle='rgba(0,0,0,.6)';ctx.fillRect(W/2-180,H-60,360,36);text(toast,W/2,H-35,18);ctx.globalAlpha=1}
+  if(muted)text('Sound off',W-14,24,12,'#ccc','right');
+}
+function overlay(a,b,c){
+  ctx.fillStyle='rgba(10,12,18,.86)';ctx.fillRect(0,0,W,H);
+  text(a,W/2,230,46,'#f4f3ee');
+  text(b,W/2,290,20,'#d2b48c');
+  if(c)text(c,W/2,350,16,'#ccc');
+  text('Press Enter, Space or click to '+(st==='pause'?'continue':st==='dead'?'try again':st==='win'?'play again':'begin'),W/2,430,18,'#ffd24a');
+}
+function draw(){
+  if(!plats){theme='winter';bg();overlay('Two Roads to Freedom','Levels 1–5: Winter, 1776  ·  Levels 6–10: The Exodus','Lead your people through danger. Stomp enemies, find secret chests, win the final battle.');return}
+  if(st!=='title'){var tx=Math.max(0,Math.min(mapW-W,P.x-W/2+P.face*60));cam+=(tx-cam)*.12}
+  bg();world();hud();
+  if(st==='dead')overlay('Hope is lost','Your people need you.','Level '+lvl+': '+NAMES[lvl-1]);
+  else if(st==='pause')overlay('Paused','Level '+lvl+': '+NAMES[lvl-1]);
+  else if(st==='win')overlay('Freedom secured','Both roads end in a new beginning.','You crossed the river and the sea.');
+  else if(st==='title')overlay('Two Roads to Freedom','Levels 1–5: Winter, 1776  ·  Levels 6–10: The Exodus','Lead your people through danger. Stomp enemies, find secret chests, win the final battle.');
+}
+
+/* ---------- music ---------- */
+var mg,nb,mLv=0,mNext=0,mStep=0,TRK={};
+var SCALES=[[0,2,3,5,7,8,10],[0,2,3,5,7,8,10],[0,2,3,5,7,9,10],[0,2,3,5,7,9,10],[0,2,3,5,7,8,11],[0,1,4,5,7,8,10],[0,1,4,5,7,8,10],[0,1,4,5,7,8,11],[0,1,4,5,7,8,11],[0,2,3,5,7,8,11]];
+var ROOTS=[57,55,52,50,45,62,59,57,64,52];
+function getAC(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();if(!mg){mg=ac.createGain();mg.gain.value=.55;mg.connect(ac.destination)}}catch(e){}return ac}
+function mf(m){return 440*Math.pow(2,(m-69)/12)}
+function mNote(f,t,d,type,v){var o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;o.connect(g);g.connect(mg);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.start(t);o.stop(t+d+.02)}
+function noise(t,d,type,freq,v){var s=ac.createBufferSource();if(!nb){nb=ac.createBuffer(1,ac.sampleRate*.3,ac.sampleRate);var a=nb.getChannelData(0);for(var i=0;i<a.length;i++)a[i]=Math.random()*2-1}s.buffer=nb;var f=ac.createBiquadFilter();f.type=type;f.frequency.value=freq;var g=ac.createGain();g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(f);f.connect(g);g.connect(mg);s.start(t);s.stop(t+d+.02)}
+function kick(t){var o=ac.createOscillator(),g=ac.createGain();o.frequency.setValueAtTime(130,t);o.frequency.exponentialRampToValueAtTime(45,t+.12);g.gain.setValueAtTime(.3,t);g.gain.exponentialRampToValueAtTime(.0001,t+.15);o.connect(g);g.connect(mg);o.start(t);o.stop(t+.18)}
+function trk(n){
+  if(TRK[n])return TRK[n];
+  var r=rng(n*131+5),sc=SCALES[n-1],mel=[],rest=Math.max(.15,.5-n*.04),prev=2;
+  for(var k=0;k<16;k++){
+    if(k%4!==0&&r()<rest){mel.push(null);continue}
+    prev=Math.max(0,Math.min(6,prev+Math.floor(r()*5)-2));
+    mel.push(sc[prev]+(r()<.15?12:0));
+  }
+  return TRK[n]={n:n,root:ROOTS[n-1],bpm:74+n*7,mel:mel,boss:n===5||n===10,wave:n<=4?'triangle':n===5?'sawtooth':n<10?'square':'sawtooth'};
+}
+function playStep(T,s,t){
+  var k=s%16,sd=60/T.bpm/2,lead=Math.floor(s/16)%4===3?12:0,m=T.mel[k];
+  if(m!=null)mNote(mf(T.root+12+lead+m),t,sd*.9,T.wave,T.wave==='triangle'?.12:.05);
+  if(k%4===0)mNote(mf(T.root-12+(k%8===4?7:0)),t,sd*3.6,'sine',.2);
+  else if(T.n>=3&&(k===6||k===14))mNote(mf(T.root-12),t,sd*.8,'sine',.14);
+  if(k===0){mNote(mf(T.root),t,sd*15,'triangle',.05);mNote(mf(T.root+7),t,sd*15,'triangle',.04)}
+  if(T.n>=2&&k%2===1)noise(t,.04,'highpass',7000,.05);
+  if(T.n>=3&&k%4===0)kick(t);
+  if(T.n>=4&&(k===4||k===12))noise(t,.12,'bandpass',1800,.12);
+  if(T.boss&&k%4===2)kick(t);
+}
+function musicUpdate(){
+  var want=(vis()&&st==='play')?lvl:0;
+  if(want!==mLv){mLv=want;mStep=0;if(want&&!muted&&getAC())mNext=ac.currentTime+.05}
+  if(!mLv||muted||!getAC())return;
+  if(mNext<ac.currentTime-.05)mNext=ac.currentTime+.02;
+  var T=trk(mLv),sd=60/T.bpm/2;
+  while(mNext<ac.currentTime+.25){playStep(T,mStep,mNext);mNext+=sd;mStep++}
+}
+
+/* ---------- input ---------- */
+var KM={ArrowLeft:'l',a:'l',A:'l',ArrowRight:'r',d:'r',D:'r',ArrowUp:'u',w:'u',W:'u',' ':'u',ArrowDown:'d',s:'d',S:'d'};
+function vis(){return location.hash==='#game'}
+function press(k){
+  if(k==='dash'){dashNow();return}
+  if(k==='u'&&!K.u)P.jb=7;
+  K[k]=1;
+}
+addEventListener('keydown',function(e){
+  if(!vis()||e.ctrlKey||e.metaKey||e.altKey)return;
+  var k=KM[e.key],extra=/^(z|Z|Shift|Enter|r|R|m|M|p|P)$/.test(e.key);
+  if(k||extra)e.preventDefault();
+  if(e.repeat)return;
+  if((e.key==='Enter'||e.key===' ')&&st!=='play'){act();return}
+  if(e.key==='z'||e.key==='Z'||e.key==='Shift'){dashNow();return}
+  if(e.key==='m'||e.key==='M'){muted=!muted;return}
+  if(e.key==='p'||e.key==='P'){if(st==='play')st='pause';else if(st==='pause')st='play';return}
+  if((e.key==='r'||e.key==='R')&&(st==='play'||st==='pause'||st==='dead')){load(lvl);P.hp=3;st='play';return}
+  if(k&&st==='play')press(k);
+});
+addEventListener('keyup',function(e){var k=KM[e.key];if(k)K[k]=0});
+addEventListener('blur',function(){K.l=K.r=K.u=K.d=0;if(st==='play'&&vis())st='pause'});
+cv.addEventListener('pointerdown',function(){if(st!=='play')act()});
+document.querySelectorAll('.pad button').forEach(function(b){
+  var k=b.dataset.k;
+  b.addEventListener('pointerdown',function(e){e.preventDefault();if(st!=='play'){act();return}press(k)});
+  ['pointerup','pointerleave','pointercancel'].forEach(function(ev){b.addEventListener(ev,function(){if(k!=='dash')K[k]=0})});
+});
+
+/* ---------- main loop (fixed 60 steps per second) ---------- */
+var last=performance.now(),acc=0;
+function loop(t){
+  requestAnimationFrame(loop);
+  musicUpdate();
+  if(!vis()){if(st==='play')st='pause';last=t;return}
+  acc+=Math.min(60,t-last);last=t;
+  while(acc>=16.667){acc-=16.667;fr++;if(st==='play')step()}
+  draw();
+}
+requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
